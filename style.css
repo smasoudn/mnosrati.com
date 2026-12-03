@@ -113,3 +113,19 @@ nav a.active{color:var(--ink);font-weight:600}
 .pub .title:hover{color:var(--accent)}
 .pub .meta{display:block;margin-top:6px;font-size:15px;line-height:1.55;color:var(--muted)}
 @media (max-width:640px){.thumb{flex-basis:100%}}
+
+/* homepage selected publications (simple list) */
+.sp-intro{margin:-12px 0 8px;font-size:16px;color:var(--muted)}
+.sp{display:flex;flex-wrap:wrap;gap:20px 36px;align-items:center;padding:32px 0;border-bottom:1px solid #DCDCD6}
+.sp:last-child{border-bottom:none}
+.sp-img{flex:0 1 420px;min-width:0;display:block}
+.sp-img img{display:block;width:100%;max-height:260px;object-fit:contain;object-position:center}
+.sp-text{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.sp-title{font-size:18px;font-weight:500;line-height:1.45;color:var(--ink)}
+.sp-title:hover{color:var(--accent)}
+.sp-authors{font-size:15px;line-height:1.5;color:var(--accent)}
+.sp-authors b{font-weight:600}
+.sp-venue{font-size:14px;color:var(--muted)}
+.sp-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.sp-links a{padding:5px 11px;border:1px solid #C9CCD3;border-radius:6px;font-size:14px;color:var(--accent);background:#fff}
+.sp-links a:hover{border-color:var(--accent)}
